@@ -1,0 +1,38 @@
+import { createNativeStackNavigator } from '@react-navigation/native-stack';
+
+import Home from '../pages/Home';
+import Calculadora from '../pages/Calculadora';
+import Abastecimento from '../pages/Abastecimento';
+
+const Stack = createNativeStackNavigator();
+
+const Main = () => {
+  return (
+    <Stack.Navigator initialRouteName="Home">
+      <Stack.Screen
+        name="Home"
+        component={Home}
+        options={{
+          header: () => null,
+        }}
+      />
+      <Stack.Screen
+        name="Calculadora"
+        component={Calculadora}
+        options={{
+          header: () => null,
+        }}
+      />
+      <Stack.Screen
+        name="Abastecimento"
+        component={Abastecimento}
+        options={{
+          header: () => null,
+        }}
+      />
+
+    </Stack.Navigator>
+  );
+};
+
+export default Main;
